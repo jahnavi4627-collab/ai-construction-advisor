@@ -1,0 +1,8 @@
+{
+  "name": "AI Construction Advisor",
+  "description": "An intelligent full-stack Q&A, material estimator, and checklist assistant powered by Google Gemini for homeowners, students, and engineers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
